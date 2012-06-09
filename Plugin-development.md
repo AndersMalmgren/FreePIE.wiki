@@ -1,4 +1,4 @@
-To create an external Plugin to use with FreePIE implement the IPlugin interface.
+To create an external Plugin to use with FreePIE implement the **IPlugin** interface.
 
 ```csharp
 [LuaGlobalType(Type = typeof(MyPluginGlobal))]
@@ -59,11 +59,11 @@ public class MyPluginGlobal
 ```
  
 
-You need to mark your Plugin with the LuaGlobalType attribute, this is so that the engine knows which type that is accessible from script.
+You need to mark your Plugin with the **LuaGlobalType** attribute, this is so that the engine knows which type that is accessible from script.
 
-CreateGlobal should return a object with all your public members that you want to expose to the script, Lua does not work with properties so use get / set methods. This object must also use the LuaGlobal attribute, its used to give it a name that you can use from the script, use camel case.
+**CreateGlobal** should return a object with all your public members that you want to expose to the script, Lua does not work with properties so use get / set methods. This object must also use the **LuaGlobal** attribute, its used to give it a name that you can use from the script, use camel case.
 
-Start is called just before the script starts to execute, here you can do start up stuff. Also if your plugin for some reason needs to be threaded you can return an action from this method, that action will be threaded.
+**Start** is called just before the script starts to execute, here you can do start up stuff. Also if your plugin for some reason needs to be threaded you can return an action from this method, that action will be threaded.
 ```csharp
     public Action Start()
     {
@@ -77,18 +77,18 @@ Start is called just before the script starts to execute, here you can do start 
         };
     }
 ```
-Stop is called when the script stops, here you can dispose your resources, if you have a threaded action like above you have to make sure it will exit, something like this
+**Stop** is called when the script stops, here you can dispose your resources, if you have a threaded action like above you have to make sure it will exit, something like this
 ```csharp
     public void Stop()
     {
         running = false;
     } 
 ```
-If your plugin is threaded you also need to trigger the Started event, this will tell the engine that your plugin is ready and that the script can start.
+If your plugin is threaded you also need to trigger the **Started** event, this will tell the engine that your plugin is ready and that the script can start.
 
-The property FriendlyName is used to give the plugin a readable name to use from the Settings page of the GUI it does not need to be camel case, or follow any special rules. Keep it pretty short since its presented in a Windows menu.
+The property **FriendlyName** is used to give the plugin a readable name to use from the Settings page of the GUI it does not need to be camel case, or follow any special rules. Keep it pretty short since its presented in a Windows menu.
 
-The GetProperty method is called at Gui start up and is used to populate the plugin settings. It will be called with an index 0 - n until the method returns false. It can look something like this.
+The **GetProperty** method is called at Gui start up and is used to populate the plugin settings. It will be called with an index 0 - n until the method returns false. It can look something like this.
 ```csharp
     public bool GetProperty(int index, IPluginProperty property)
     {
@@ -117,7 +117,7 @@ The GetProperty method is called at Gui start up and is used to populate the plu
 ```
 Its important that the property.DefaultValue is strongly typed because it will be used by the engine to determine the type of the property. Do property.DefaultValue = 1 not property.DefaultValue = "1"
 
-SetProperties will be called just before the Start method, it will give you a dictionary with the key defined in the GetProperty method and the value is the selected value for the property. For the above GetProperty example the SetProperties should look something like this
+**SetProperties** will be called just before the **Start** method, it will give you a dictionary with the key defined in the **GetProperty** method and the value is the selected value for the property. For the above **GetProperty** example the **SetProperties** should look something like this
 ```csharp
     public bool SetProperties(Dictionary<string, object> properties)
     {
@@ -125,7 +125,7 @@ SetProperties will be called just before the Start method, it will give you a di
         float floatValue = (float)properties["FloatValue"];
     }
 ```
-DoBeforeNextExecute Is a method that will be called on each iteration of the script, here you can read / write from / to your Hardware and also trigger a Update event. Lua isn't thread safe and if your plugin is threaded its Update event has to be triggered from this method. An example on a usage for this method (Example is from the AHRS IMU plugin included in the FreePIE source)
+**DoBeforeNextExecute** Is a method that will be called on each iteration of the script, here you can read / write from / to your Hardware and also trigger a **Update** event. Lua isn't thread safe and if your plugin is threaded its Update event has to be triggered from this method. An example on a usage for this method (Example is from the AHRS IMU plugin included in the FreePIE source)
 ```csharp
     public void DoBeforeNextExecute()
     {
@@ -136,11 +136,11 @@ DoBeforeNextExecute Is a method that will be called on each iteration of the scr
         }
     }
 ```
-The background thread (See the section about Start) reads data from the hardware and if new data is available it will set the newData boolean to true. This will ensure that the OnUpdate event is triggered on the Lua thread,
+The background thread (See the section about **Start**) reads data from the hardware and if new data is available it will set the newData boolean to true. This will ensure that the **OnUpdate** event is triggered on the Lua thread,
 
-Your plugin does not need to implement an event, but if you do please follow the name standard and name it Update (Events are not a Lua standard, thats why we use C# Pascal case here instead).
+Your plugin does not need to implement an event, but if you do please follow the name standard and name it **Update** (Events are not a Lua standard, thats why we use C# Pascal case here instead).
 
-Your global object can have any kind of public methods, just make sure they are named using camel case and that setters and getters are prefixed with set and get, setYaw and getYaw Its a good practice to keep the global object class clean of hardware implementation, just use it as a bridge for your plugin like this
+Your global object can have any kind of public methods, just make sure they are named using camel case and that setters and getters are prefixed with set and get, **setYaw** and **getYaw** Its a good practice to keep the global object class clean of hardware implementation, just use it as a bridge for your plugin like this
 
 ```csharp
     [LuaGlobal(Name = "myPlugin")]
@@ -165,6 +165,6 @@ Your global object can have any kind of public methods, just make sure they are 
     }
 ```
 
-If you are part of the FreePIE team and want to create an internal plugin (A plugin to be shipped with the FreePIE package) you should instead inherit from Plugin, and your global should inherit from UpdateblePluginGlobal, note that your global class only need to inherit from this base class if it needs Update event functionality.
+If you are part of the FreePIE team and want to create an internal plugin (A plugin to be shipped with the FreePIE package) you should instead inherit from **Plugin**, and your global should inherit from **UpdateblePluginGlobal**, note that your global class only need to inherit from this base class if it needs Update event functionality.
 
 For an example of all the features look at the AhrsImuPlugin csharp file
