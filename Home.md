@@ -4,6 +4,8 @@
 
 FreePIE is very similar to the popular utility GlovePIE, but encourages open development and integration with any device. The software is designed to allow third party developers to add their own I/O plugins either through direct integration into the core library or through a separately compiled plugin mechanism.
 
+* [Official FreePIE forum ](
+http://www.mtbs3d.com/phpBB/viewforum.php?f=139)
 * For an example on how to implement an I/O plugin for FreePIE please see this wiki page.
 [Plugin development](
 https://github.com/AndersMalmgren/FreePIE/wiki/Plugin-development)
