@@ -1,4 +1,4 @@
-To create an external Plugin to use with FreePIE implement the **IPlugin** interface.
+To create an external Plugin to use with FreePIE reference the **FreePIE.Core.Contracts** assembly and implement the **IPlugin** interface.
 
 ```csharp
 [LuaGlobalType(Type = typeof(MyPluginGlobal))]
