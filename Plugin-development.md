@@ -61,7 +61,7 @@ public class MyPluginGlobal
 
 You need to mark your Plugin with the **LuaGlobalType** attribute, this is so that the engine knows which type that is accessible from script.
 
-**CreateGlobal** should return a object with all your public members that you want to expose to the script, Lua does not work with properties so use get / set methods. This object must also use the **LuaGlobal** attribute, its used to give it a name that you can use from the script, use camel case.
+**CreateGlobal** should return a object with all your public members that you want to expose to the script. This object must also use the **LuaGlobal** attribute, its used to give it a name that you can use from the script, use camel case.
 
 **Start** is called just before the script starts to execute, here you can do start up stuff. Also if your plugin for some reason needs to be threaded you can return an action from this method, that action will be threaded.
 ```csharp
