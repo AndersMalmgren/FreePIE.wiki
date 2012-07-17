@@ -14,7 +14,7 @@ And using Enums
 keyboard:getPressed(Key.LeftShift)
 ```
 Until we have code completion you have to check here for the objects and their public members.
-Lets start with the helper objects
+Lets start with the helper objects **Code completion is now implemented, we wont update below with new plugins**
 
 **diagnostics** Used to write debugging info to the console
 
