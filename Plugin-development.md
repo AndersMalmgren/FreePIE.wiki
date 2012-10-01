@@ -140,7 +140,7 @@ The background thread (See the section about **Start**) reads data from the hard
 
 Your plugin does not need to implement an event, but if you do please follow the name standard and name it **Update** (Events are not a Lua standard, thats why we use C# Pascal case here instead).
 
-Your global object can have any kind of public methods, just make sure they are named using camel case and that setters and getters are prefixed with set and get, **setYaw** and **getYaw** Its a good practice to keep the global object class clean of hardware implementation, just use it as a bridge for your plugin like this
+Your global object can have any kind of public methods, just make sure they are named using camel case and that .NET style Properties are pascal cased. Its a good practice to keep the global object class clean of hardware implementation, just use it as a bridge for your plugin like this
 
 ```csharp
     [LuaGlobal(Name = "myPlugin")]
@@ -153,15 +153,11 @@ Your global object can have any kind of public methods, just make sure they are 
             this.myPlugin = myPlugin;
         }
 
-        public void setYaw(double yaw)
+        public double Yaw
         {
-            myPlugin.Yaw = yaw;
+            get { return myPlugin.Yaw; }
+            set { myPlugin.Yaw = value; }
         } 
-
-        public double getYaw()
-        {
-            return myPlugin.Yaw;
-        }
     }
 ```
 
