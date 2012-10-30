@@ -1,7 +1,7 @@
 To create an external Plugin to use with FreePIE reference the **FreePIE.Core.Contracts** assembly and implement the **IPlugin** interface.
 
 ```csharp
-[LuaGlobalType(Type = typeof(MyPluginGlobal))]
+[GlobalType(Type = typeof(MyPluginGlobal))]
 public class MyPlugin : IPlugin
 {
     public object CreateGlobal()
@@ -41,7 +41,7 @@ public class MyPlugin : IPlugin
     }
 } 
 
-[LuaGlobal(Name = "myPlugin")]
+[Global(Name = "myPlugin")]
 public class MyPluginGlobal
 {
     private readonly MyPlugin myPlugin; 
@@ -59,9 +59,9 @@ public class MyPluginGlobal
 ```
  
 
-You need to mark your Plugin with the **LuaGlobalType** attribute, this is so that the engine knows which type that is accessible from script.
+You need to mark your Plugin with the **GlobalType** attribute, this is so that the engine knows which type that is accessible from script.
 
-**CreateGlobal** should return a object with all your public members that you want to expose to the script. This object must also use the **LuaGlobal** attribute, its used to give it a name that you can use from the script, use camel case.
+**CreateGlobal** should return a object with all your public members that you want to expose to the script. This object must also use the **Global** attribute, its used to give it a name that you can use from the script, use camel case.
 
 **Start** is called just before the script starts to execute, here you can do start up stuff. Also if your plugin for some reason needs to be threaded you can return an action from this method, that action will be threaded.
 ```csharp
@@ -125,7 +125,7 @@ Its important that the property.DefaultValue is strongly typed because it will b
         float floatValue = (float)properties["FloatValue"];
     }
 ```
-**DoBeforeNextExecute** Is a method that will be called on each iteration of the script, here you can read / write from / to your Hardware and also trigger a **Update** event. Lua isn't thread safe and if your plugin is threaded its Update event has to be triggered from this method. An example on a usage for this method (Example is from the AHRS IMU plugin included in the FreePIE source)
+**DoBeforeNextExecute** Is a method that will be called on each iteration of the script, here you can read / write from / to your Hardware and also trigger a **Update** event. The script engine isn't thread safe and if your plugin is threaded its Update event has to be triggered from this method. An example on a usage for this method (Example is from the AHRS IMU plugin included in the FreePIE source)
 ```csharp
     public void DoBeforeNextExecute()
     {
@@ -136,14 +136,14 @@ Its important that the property.DefaultValue is strongly typed because it will b
         }
     }
 ```
-The background thread (See the section about **Start**) reads data from the hardware and if new data is available it will set the newData boolean to true. This will ensure that the **OnUpdate** event is triggered on the Lua thread,
+The background thread (See the section about **Start**) reads data from the hardware and if new data is available it will set the newData boolean to true. This will ensure that the **OnUpdate** event is triggered on the script thread,
 
-Your plugin does not need to implement an event, but if you do please follow the name standard and name it **Update** (Events are not a Lua standard, thats why we use C# Pascal case here instead).
+Your plugin does not need to implement an event, but if you do please follow the name standard and name it **update**.
 
-Your global object can have any kind of public methods, just make sure they are named using camel case and that .NET style Properties are pascal cased. Its a good practice to keep the global object class clean of hardware implementation, just use it as a bridge for your plugin like this
+Your global object can have any kind of public methods, just make sure they are named using camel case. Its a good practice to keep the global object class clean of hardware implementation, just use it as a bridge for your plugin like this
 
 ```csharp
-    [LuaGlobal(Name = "myPlugin")]
+    [Global(Name = "myPlugin")]
     public class MyPluginGlobal
     {
         private readonly MyPlugin myPlugin;
@@ -153,7 +153,7 @@ Your global object can have any kind of public methods, just make sure they are 
             this.myPlugin = myPlugin;
         }
 
-        public double Yaw
+        public double yaw
         {
             get { return myPlugin.Yaw; }
             set { myPlugin.Yaw = value; }
