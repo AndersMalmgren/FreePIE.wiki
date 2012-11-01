@@ -18,6 +18,7 @@ keyboard.getPressed(Key.LeftShift)
 ```
 
 FreePIE includes all standard Python libs so you can use them from script, the code completion database does not contain these libraries, the plan is to support these in a later version of FreePIE. 
+http://docs.python.org/2/library/index.html
 
 Math lib example: http://docs.python.org/2/library/math.html
 ```python
