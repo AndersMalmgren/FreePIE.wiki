@@ -5,6 +5,9 @@ If you need help with the Python syntax please look at the Python syntax referen
 
 http://docs.python.org/2/reference/
 
+Please see the [script examples](
+http://andersmalmgren.github.com/FreePIE/samples.html) for ideas.
+
 Plugin event can be declared like this
 ```python
 def update():
