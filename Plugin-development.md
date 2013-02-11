@@ -164,3 +164,8 @@ Your global object can have any kind of public methods, just make sure they are 
 If you are part of the FreePIE team and want to create an internal plugin (A plugin to be shipped with the FreePIE package) you should instead inherit from **Plugin**, and your global should inherit from **UpdateblePluginGlobal**, note that your global class only need to inherit from this base class if it needs Update event functionality.
 
 For an example of all the features look at the AhrsImuPlugin csharp file
+
+### Debug external Plugin
+Its a bit more complicated to debug a plugin that's not part of the FreePIE core.
+Right click your Plugin's Class Library Project and select **Properties** and **Debug**.
+Tick "Start external project" and browse to the install directory of FreePIE and select FreePIE.exe. You also need to copy the output of your Library to the Plugin folder of FreePIE. Select **Build** and change the output path from **bin\xxx** to the plugin folder of FreePIE. You can now debug like normal.
