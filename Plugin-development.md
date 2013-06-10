@@ -99,8 +99,8 @@ The **GetProperty** method is called at Gui start up and is used to populate the
                 property.Caption = "Property name";
                 property.HelpText = "This is a helptext to describe what this option does"; 
 
-                property.Choices.Add(1, "This is option one in dropdown");
-                property.Choices.Add(2, "This is option two in dropdown"); 
+                property.Choices.Add("This is option one in dropdown", 1);
+                property.Choices.Add("This is option two in dropdown", 2); 
 
                 property.DefaultValue = 1;
                 return true;
