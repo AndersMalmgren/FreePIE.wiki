@@ -59,7 +59,7 @@ public class MyPluginGlobal
 ```
  
 
-You need to mark your Plugin with the **GlobalType** attribute, this is so that the engine knows which type that is accessible from script. **IsIndex** is a optional setting on the attribute that tells the engine that the plugin global is indexed, this should be used when the **CreateGlobal** method returns a Collection of globals.
+You need to mark your Plugin with the **GlobalType** attribute, this is so that the engine knows which type that is accessible from script. **IsIndexed** is a optional setting on the attribute that tells the engine that the plugin global is indexed, this should be used when the **CreateGlobal** method returns a Collection of globals.
 
 **CreateGlobal** should return a object with all your public members that you want to expose to the script. This object must also use the **Global** attribute, its used to give it a name that you can use from the script, use camel case.
 
