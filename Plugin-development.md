@@ -169,3 +169,5 @@ For an example of all the features look at the AhrsImuPlugin csharp file
 Its a bit more complicated to debug a plugin that's not part of the FreePIE core.
 Right click your Plugin's Class Library Project and select **Properties** and **Debug**.
 Tick "Start external project" and browse to the install directory of FreePIE and select FreePIE.exe. You also need to copy the output of your Library to the Plugin folder of FreePIE. Select **Build** and change the output path from **bin\xxx** to the plugin folder of FreePIE. You can now debug like normal.
+
+**Note** If you use the install folder under Program files and you have UAC turned on you will run into security problems, you can copy the install folder to a separate folder and debug from there.
