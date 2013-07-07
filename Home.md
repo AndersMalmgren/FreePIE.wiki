@@ -12,3 +12,4 @@ https://github.com/AndersMalmgren/FreePIE/wiki/Plugin-development)
 * Please see the scripting section for help with scripting syntax.
 [Scripting](
 https://github.com/AndersMalmgren/FreePIE/wiki/Scripting)
+* How to use [FreePIE IO](https://github.com/AndersMalmgren/FreePIE/wiki/IO-Plugin) from external software
