@@ -125,7 +125,7 @@ internal class Program
 }
 ```
 
-*The result int returned from the read function is a flag and you can use it like this to get a list of slots that have been updated since last read
+* The result int returned from the read function is a flag and you can use it like this to get a list of slots that have been updated since last read
 
 ```
 private IEnumerable<int> GetUpdatedIndices(int result)
