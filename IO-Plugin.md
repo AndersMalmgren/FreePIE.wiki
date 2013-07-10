@@ -124,3 +124,25 @@ internal class Program
     }
 }
 ```
+
+The result int returned from the read function is a flag and you can use it like this to get a list of slots that have been updated since last read
+
+```
+private IEnumerable<int> GetUpdatedIndices(int result)
+{
+    int i = 0;
+    while(result > 0)
+    {
+    if(result & 1)
+        yield return i;
+     
+    result >>= 1;
+    i++;
+    }
+}
+     
+var result = freepie_io_6dof_read(0, slots, data);
+     
+foreach(int index in GetUpdatedIndices(result))
+    System.Console.WriteLine("updated: " + data[index]);
+```
