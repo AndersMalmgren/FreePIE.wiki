@@ -50,8 +50,8 @@ internal class Program
         {
             Data data;
             var result = freepie_io_6dof_read(ReadFromIndex, slots, out data);
-
-            Console.WriteLine("Yaw: {0}, Pitch: {1}, Roll: {2}, X: {3}, Y: {4}, Z: {5}", data.Yaw, data.Pitch,
+            if(result != 0)
+                Console.WriteLine("Yaw: {0}, Pitch: {1}, Roll: {2}, X: {3}, Y: {4}, Z: {5}", data.Yaw, data.Pitch,
                                 data.Roll, data.X, data.Y, data.Z);
         }
     }
