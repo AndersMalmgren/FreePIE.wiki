@@ -9,7 +9,8 @@ Do not include the dll in your software, this makes it harder for the FreePIE te
 SetDllDirectory
 ```
 
-Using C#
+C# examples
+* Read from one slot
 ```csharp
 internal class Program
 {
@@ -49,16 +50,76 @@ internal class Program
         while (true)
         {
             Data data;
-            var result = freepie_io_6dof_read(ReadFromIndex, slots, out data);
+            var result = freepie_io_6dof_read(ReadFromIndex, 1, out data);
             if(result != 0)
-                Console.WriteLine("Yaw: {0}, Pitch: {1}, Roll: {2}, X: {3}, Y: {4}, Z: {5}", data.Yaw, data.Pitch,
+            Console.WriteLine("Yaw: {0}, Pitch: {1}, Roll: {2}, X: {3}, Y: {4}, Z: {5}", data.Yaw, data.Pitch,
                                 data.Roll, data.X, data.Y, data.Z);
         }
     }
 
     private static void SetFreePIEDllPath()
     {
-        var path = Registry.GetValue(@"HKEY_CURRENT_USER\Software\FreePIE", "path", string.Empty) as string;
+        var path = @"C:\Users\ama\Documents\Projekt\FreePIE\Output";
+        SetDllDirectory(path);
+    }
+}
+```
+* Read from all slots
+```csharp
+internal class Program
+{
+    [StructLayout(LayoutKind.Sequential)]
+    private struct Data
+    {
+        public float Yaw;
+        public float Pitch;
+        public float Roll;
+
+        public float X;
+        public float Y;
+        public float Z;
+    }
+
+    [DllImport("kernel32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    private static extern bool SetDllDirectory(string lpPathName);
+
+    [DllImport("freepie_io.dll")]
+    private static extern int freepie_io_6dof_slots();
+
+    [DllImport("freepie_io.dll", CallingConvention = CallingConvention.Cdecl)]
+    private static extern int freepie_io_6dof_read(int index, int length, [Out][MarshalAs(UnmanagedType.LPArray, SizeParamIndex = 1)]Data[] data);
+
+    private const int ReadFromIndex = 0;
+
+    private static void Main(string[] args)
+    {
+        SetFreePIEDllPath();
+
+        var slots = freepie_io_6dof_slots();
+
+        if (ReadFromIndex >= slots)
+            throw new Exception("Trying to read from an invalid slot");
+
+        while (true)
+        {
+            Data[] arr = new Data[slots];
+            var result = freepie_io_6dof_read(ReadFromIndex, slots, arr);
+            if (result != 0)
+            {
+                for (int i = 0; i < slots; i++)
+                {
+                    var data = arr[i];
+                    Console.WriteLine("Slot: {6}, Yaw: {0}, Pitch: {1}, Roll: {2}, X: {3}, Y: {4}, Z: {5}", data.Yaw, data.Pitch,
+                        data.Roll, data.X, data.Y, data.Z, i);
+                }
+            }
+        }
+    }
+
+    private static void SetFreePIEDllPath()
+    {
+        var path = @"C:\Users\ama\Documents\Projekt\FreePIE\Output";
         SetDllDirectory(path);
     }
 }
