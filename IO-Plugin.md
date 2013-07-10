@@ -1,6 +1,6 @@
 You can write and read values to and from FreePIE 1.0.355.0 or greater.
 
-This is a generic way of games and software to support a wide rage of trackers
+This is a generic way of games and software to support a wide range of trackers
 
 The source code for the client library can be found [here](https://github.com/AndersMalmgren/FreePIE/tree/master/Lib/IO).
 
