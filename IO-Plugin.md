@@ -59,7 +59,7 @@ internal class Program
 
     private static void SetFreePIEDllPath()
     {
-        var path = @"C:\Users\ama\Documents\Projekt\FreePIE\Output";
+        var path = Registry.GetValue(string.Format("{0}\\Software\\{1}", Registry.CurrentUser, "FreePIE"), "path", null) as string;
         SetDllDirectory(path);
     }
 }
@@ -119,7 +119,7 @@ internal class Program
 
     private static void SetFreePIEDllPath()
     {
-        var path = @"C:\Users\ama\Documents\Projekt\FreePIE\Output";
+        var path = Registry.GetValue(string.Format("{0}\\Software\\{1}", Registry.CurrentUser, "FreePIE"), "path", null) as string;
         SetDllDirectory(path);
     }
 }
