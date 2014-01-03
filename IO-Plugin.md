@@ -125,6 +125,67 @@ internal class Program
 }
 ```
 
+* Write to one slot
+```csharp
+    internal class Program
+    {
+        [StructLayout(LayoutKind.Sequential)]
+        private struct Data
+        {
+            public float Yaw;
+            public float Pitch;
+            public float Roll;
+
+            public float X;
+            public float Y;
+            public float Z;
+        }
+
+        [DllImport("kernel32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
+        [return: MarshalAs(UnmanagedType.Bool)]
+        private static extern bool SetDllDirectory(string lpPathName);
+
+        [DllImport("freepie_io.dll")]
+        private static extern int freepie_io_6dof_slots();
+
+        [DllImport("freepie_io.dll", CallingConvention = CallingConvention.Cdecl)]
+        private static extern int freepie_io_6dof_write(int index, int length, Data[] data);
+
+        private const int WriteToIndex = 0;
+
+        private static void Main(string[] args)
+        {
+            SetFreePIEDllPath();
+
+            var yaw = 0f;
+
+            var arr = new Data[1];
+
+            while (true)
+            {
+                arr[0] = new Data
+                {
+                    Yaw = yaw
+                };
+                yaw = yaw + 0.1f;
+                if (yaw > 180)
+                    yaw = -180;
+
+                var result = freepie_io_6dof_write(WriteToIndex, 1, arr);
+                if(result != 0)
+                    throw new Exception(string.Format("Could not write to slot {0}", WriteToIndex));
+
+            }
+        }
+
+        private static void SetFreePIEDllPath()
+        {
+            var path = Registry.GetValue(string.Format("{0}\\Software\\{1}", Registry.CurrentUser, "FreePIE"), "path", null) as string;
+            SetDllDirectory(path);
+        }
+    }
+```
+
 * The result int returned from the read function is a flag and you can use it like this to get a list of slots that have been updated since last read
 
 ```
