@@ -146,3 +146,18 @@ var result = freepie_io_6dof_read(0, slots, data);
 foreach(int index in GetUpdatedIndices(result))
     System.Console.WriteLine("updated: " + data[index]);
 ```
+
+### FreePIE scripts
+* Writing data to your program from FreePIE
+```python
+   freePieIO[0].yaw = mouse.deltaX
+```
+
+* Reading data in FreePIE written from your program
+```python
+def update():
+	diagnostics.watch(freePieIO[0].yaw)
+	
+if starting:
+	freePieIO[0].update += update
+```
