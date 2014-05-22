@@ -1,18 +1,15 @@
-
 Basics
 ======
 
 Once FreePIE is installed, you can run FreePIE.exe, open or write a script, and run it. A script defines how your device is mapped to keyboard/mouse inputs. For example, this simple wiimote script will map up on the dpad to the up arrow key.
 
+```python
     def update():
-        if wiimote[0].buttons.button_down(WiimoteButtons.DPadUp):
-            keyboard.setKeyDown(Key.UpArrow)
-        else:
-            keyboard.setKeyUp(Key.UpArrow)
+        keyboard.setKey(Key.UpArrow, wiimote[0].buttons.button_down(WiimoteButtons.DPadUp))
     
     if starting:
         wiimote[0].buttons.update += update
-
+```
 While that script is running, pressing up on the wiimote will be the same as pressing up on your keyboard.
 
 
