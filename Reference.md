@@ -331,14 +331,7 @@
 </li>  <li>update <code>Event</code>
 </li>  <li>yaw <code>Single yaw</code>
 </li></ul>
-</li>  <li>p90MotionController 
-<ul>
-  <li>pitch <code>Single pitch</code>
-</li>  <li>roll <code>Single roll</code>
-</li>  <li>update <code>Event</code>
-</li>  <li>yaw <code>Single yaw</code>
-</li></ul>
-</li>  <li>ppJoy 
+</li>   <li>ppJoy 
 <ul>
   <li>setAxis <code>void setAxis (AxisTypes axisType,Int32 value)</code>
 </li>  <li>setButton <code>void setButton (Int32 button,Boolean pressed)</code>
