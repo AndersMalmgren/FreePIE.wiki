@@ -8,6 +8,6 @@ This page is for wiki style added scripts by the Community. The syntax for code 
 
 
 **Speech to keyboard commands**
-https://github.com/NoxWings/FreePie-Scripts/blob/master/VoiceCommand.py
-**Instructions to use/modify it**
-https://github.com/NoxWings/FreePie-Scripts#voicecommandpy
+- Source: https://github.com/NoxWings/FreePie-Scripts/blob/master/VoiceCommand.py
+- Usage: https://github.com/NoxWings/FreePie-Scripts#voicecommandpy
+
