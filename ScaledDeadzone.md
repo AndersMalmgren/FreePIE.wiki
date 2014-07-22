@@ -1,0 +1,16 @@
+Requires [EnsureMapRange](https://github.com/AndersMalmgren/FreePIE/wiki/EnsureMapRange)
+
+
+```python
+
+def ScaledDeadzone(val, mini, maxi, dz):
+	scaled = EnsureMapRange(val,mini,maxi, -1.0,1.0)
+	
+	output = 0.0
+	
+	if abs(scaled) > dz:
+		output = EnsureMapRange(abs(scaled), dz, 1.0, 0.0, 1.0) * sign(val)
+	
+	return EnsureMapRange(output,-1.0,1.0, mini,maxi)
+
+```
