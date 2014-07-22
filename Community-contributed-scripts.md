@@ -1,0 +1,7 @@
+This page is for wiki style added scripts by the Community. The syntax for code highlighting 
+
+&#96;&#96;&#96;python
+
+&#35;Python code goes here
+
+&#96;&#96;&#96;
