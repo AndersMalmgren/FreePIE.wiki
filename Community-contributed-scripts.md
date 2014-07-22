@@ -11,3 +11,6 @@ This page is for wiki style added scripts by the Community. The syntax for code 
 - Source: https://github.com/NoxWings/FreePie-Scripts/blob/master/VoiceCommand.py
 - Usage: https://github.com/NoxWings/FreePie-Scripts#voicecommandpy
 
+
+**Useful Snippets:**
+* [EnsureMapRange](https://github.com/AndersMalmgren/FreePIE/wiki/EnsureMapRange)
