@@ -14,3 +14,4 @@ https://github.com/AndersMalmgren/FreePIE/wiki/Plugin-development)
 [Scripting](
 https://github.com/AndersMalmgren/FreePIE/wiki/Scripting)
 * How to use [FreePIE IO](https://github.com/AndersMalmgren/FreePIE/wiki/IO-Plugin) from external software
+* [Community contributed scripts](https://github.com/AndersMalmgren/FreePIE/wiki/Community-contributed-scripts)
