@@ -3,7 +3,7 @@ Requires [EnsureMapRange](https://github.com/AndersMalmgren/FreePIE/wiki/EnsureM
 
 ```python
 
-def ScaledDeadzone(val, mini, maxi, dz):
+def ScaledDeadzone(val, mini, maxi, dz): #Paremeters are Value, Minimum, Maximum and Deadzone Size.
 	scaled = EnsureMapRange(val,mini,maxi, -1.0,1.0)
 	
 	output = 0.0
