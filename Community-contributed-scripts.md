@@ -14,3 +14,4 @@ This page is for wiki style added scripts by the Community. The syntax for code 
 
 **Useful Snippets:**
 * [EnsureMapRange](https://github.com/AndersMalmgren/FreePIE/wiki/EnsureMapRange)
+* [Sign](https://github.com/AndersMalmgren/FreePIE/wiki/Sign)
