@@ -1,4 +1,4 @@
-Requires [EnsureMapRange](https://github.com/AndersMalmgren/FreePIE/wiki/EnsureMapRange) and Sign
+Requires [EnsureMapRange](https://github.com/AndersMalmgren/FreePIE/wiki/EnsureMapRange) and [Sign](https://github.com/AndersMalmgren/FreePIE/wiki/Sign)
 
 
 ```python
