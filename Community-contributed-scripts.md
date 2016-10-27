@@ -12,4 +12,4 @@ This page is for wiki style added scripts by the Community. The syntax for code 
 - [Usage Example](https://github.com/NoxWings/FreePie-Scripts/blob/master/README.md#voicetokeyboardpy)
 
 **Combine racing pedal axes into single axis flightsim rudder**
-- [Combine racing pedals](https://gist.github.com/gyrovague/e7c66b8579f330f1ad40318d5f1127ac)
+- [Combine racing pedals](https://gist.github.com/gyrovague/a2a4ef1bc5f84936ebcfb7f72ca67b08)
