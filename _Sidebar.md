@@ -1,4 +1,4 @@
-Table of Contents
+**Table of Contents**
 
 * [Home](https://github.com/AndersMalmgren/FreePIE/wiki)
 * [Community-Contributed Scripts](https://github.com/AndersMalmgren/FreePIE/wiki/Community-contributed-scripts)
