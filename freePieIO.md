@@ -2,7 +2,7 @@ This page contains some usage examples of the `freePieIO` library.
 
 Note: Do not include the dll in your software, this makes it harder for the FreePIE team to upgrade the client library, instead read the path to the FreePIE folder from window registry. Load the path using win32 `SetDllDirectory`.
 
-#### C# Examples
+# C# Examples
 
 Reading from one slot:
 
@@ -205,7 +205,7 @@ foreach(int index in GetUpdatedIndices(result))
     System.Console.WriteLine("updated: " + data[index]);
 ```
 
-#### FreePIE Examples
+# FreePIE Examples
 
 Writing data to your program from FreePIE:
 
