@@ -160,7 +160,7 @@ This page contains the full reference for each of FreePIE's built-in plugins and
 * wheelMax `Int32 wheelMax`
 * wheelUp `Boolean wheelUp`
 
-The mouse plugin allows you to control and get the status of the mouse form your script.
+The mouse plugin allows you to control and get the status of the mouse from your script.
 
 However, controlling the mouse is often inaccurate using this library, since you can only control the mouse's "delta", or speed into a specific direction, and Python's execution timing isn't always 100% accurate. Consequently, you also cannot move it to a specific position. **Check out [this guide](https://github.com/AndersMalmgren/FreePIE/wiki/Accurately-Controlling-Your-Mouse-Pointer) on accurately controlling your mouse.**
 
@@ -185,7 +185,7 @@ However, controlling the mouse is often inaccurate using this library, since you
 ### `speech`
 
 * said `Boolean said (String text)`
-* said `Boolean said (String text,Single confidence)`
+* said `Boolean said (String text, Single confidence)`
 * say `void say (String text)`
 * selectVoice `void selectVoice (String name)`
 
@@ -528,14 +528,14 @@ The naming scheme is taken from the [.NET Key Enum](https://docs.microsoft.com/e
 
 ### `diagnostics`
 
-`diagnostics` allows scripts to communicate debug info, watch values, and notifications to FreePIE's UI and as Windows notifications.
+* debug `void debug (String format, Object[] args)`, `void debug (Object arg)`<br>
+  *Sends a message to the Console tab in FreePIE.*
+* notify `void notify (String title), (String title, String message),` `(String title, String message, Object[] args)`<br>
+  *Launches a Windows Notification, with an optional title.*
+* watch `void watch (Object value)`<br>
+  *Sends a given value to FreePIE's Watch tab.* 
 
-* debug `void debug (String format, Object[] args)`, `void debug (Object arg)`
-  Sends a message to the *Console* tab in FreePIE.
-* notify `void notify (String title), (String title, String message), (String title, String message, Object[] args)
-  Launches a Windows Notification, with an optional title. 
-* watch `void watch (Object value)`
-  Sends a given value to FreePIE's *Watch* tab. 
+`diagnostics` allows scripts to communicate debug info, watch values, and notifications to FreePIE's UI and as Windows notifications.
 
 
 ### `filters`
