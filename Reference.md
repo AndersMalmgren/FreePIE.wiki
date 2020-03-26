@@ -1,1460 +1,570 @@
-<ul>
-  <li>
-    ahrsImu<ul>
-      <li>
-        pitch <code>Single pitch</code>
-      </li>
-      <li>
-        roll <code>Single roll</code>
-      </li>
-      <li>
-        update <code>Event</code>
-      </li>
-      <li>
-        yaw <code>Single yaw</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    android<ul>
-      <li>
-        googlePitch <code>Double googlePitch</code>
-      </li>
-      <li>
-        googleRoll <code>Double googleRoll</code>
-      </li>
-      <li>
-        googleYaw <code>Double googleYaw</code>
-      </li>
-      <li>
-        pitch <code>Double pitch</code>
-      </li>
-      <li>
-        raw <code>RawGlobal raw</code><ul>
-          <li>
-            ax <code>Double ax</code>
-          </li>
-          <li>
-            ay <code>Double ay</code>
-          </li>
-          <li>
-            az <code>Double az</code>
-          </li>
-          <li>
-            gx <code>Double gx</code>
-          </li>
-          <li>
-            gy <code>Double gy</code>
-          </li>
-          <li>
-            gz <code>Double gz</code>
-          </li>
-          <li>
-            mx <code>Double mx</code>
-          </li>
-          <li>
-            my <code>Double my</code>
-          </li>
-          <li>
-            mz <code>Double mz</code>
-          </li>
-        </ul>
-      </li>
-      <li>
-        roll <code>Double roll</code>
-      </li>
-      <li>
-        update <code>Event</code>
-      </li>
-      <li>
-        yaw <code>Double yaw</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    AxisTypes <code>Enum</code><ul>
-      <li>
-        Dial <code>Dial = 7</code>
-      </li>
-      <li>
-        Slider <code>Slider = 4</code>
-      </li>
-      <li>
-        X <code>X = 0</code>
-      </li>
-      <li>
-        XRotation <code>XRotation = 5</code>
-      </li>
-      <li>
-        Y <code>Y = 1</code>
-      </li>
-      <li>
-        YRotation <code>YRotation = 6</code>
-      </li>
-      <li>
-        ZAxis <code>ZAxis = 2</code>
-      </li>
-      <li>
-        ZRotation <code>ZRotation = 3</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    cinemizer<ul>
-      <li>
-        pitch <code>Single pitch</code>
-      </li>
-      <li>
-        roll <code>Single roll</code>
-      </li>
-      <li>
-        update <code>Event</code>
-      </li>
-      <li>
-        yaw <code>Single yaw</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    diagnostics<ul>
-      <li>
-        debug <code>void debug (String format,Object[] args)</code>
-      </li>
-      <li>
-        debug <code>void debug (Object arg)</code>
-      </li>
-      <li>
-        watch <code>void watch (Object value)</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    filters<ul>
-      <li>
-        continuousRotation <code>Double continuousRotation (Double x)</code>
-      </li>
-      <li>
-        continuousRotation <code>Double continuousRotation (Double x,Units unit)</code>
-      </li>
-      <li>
-        deadband <code>Double deadband (Double x,Double deadZone,Double minY,Double maxY)</code>
-      </li>
-      <li>
-        deadband <code>Double deadband (Double x,Double deadZone)</code>
-      </li>
-      <li>
-        delta <code>Double delta (Double x)</code>
-      </li>
-      <li>
-        ensureMapRange <code>Double ensureMapRange (Double x,Double xMin,Double xMax,Double yMin,Double yMax)</code>
-      </li>
-      <li>
-        mapRange <code>Double mapRange (Double x,Double xMin,Double xMax,Double yMin,Double yMax)</code>
-      </li>
-      <li>
-        simple <code>Double simple (Double x,Double smoothing)</code>
-      </li>
-      <li>
-        stopWatch <code>Boolean stopWatch (Boolean state,Int32 milliseconds)</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    freeImu<ul>
-      <li>
-        pitch <code>Single pitch</code>
-      </li>
-      <li>
-        roll <code>Single roll</code>
-      </li>
-      <li>
-        update <code>Event</code>
-      </li>
-      <li>
-        yaw <code>Single yaw</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    freePieIO<ul>
-      <li>
-        pitch <code>Single pitch</code>
-      </li>
-      <li>
-        roll <code>Single roll</code>
-      </li>
-      <li>
-        update <code>Event</code>
-      </li>
-      <li>
-        x <code>Single x</code>
-      </li>
-      <li>
-        y <code>Single y</code>
-      </li>
-      <li>
-        yaw <code>Single yaw</code>
-      </li>
-      <li>
-        z <code>Single z</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    freespace<ul>
-      <li>
-        continuousYawMode <code>Boolean continuousYawMode</code>
-      </li>
-      <li>
-        pitch <code>Double pitch</code>
-      </li>
-      <li>
-        roll <code>Double roll</code>
-      </li>
-      <li>
-        yaw <code>Double yaw</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    freeTrack<ul>
-      <li>
-        pitch <code>Single pitch</code>
-      </li>
-      <li>
-        roll <code>Single roll</code>
-      </li>
-      <li>
-        update <code>Event</code>
-      </li>
-      <li>
-        x <code>Single x</code>
-      </li>
-      <li>
-        y <code>Single y</code>
-      </li>
-      <li>
-        yaw <code>Single yaw</code>
-      </li>
-      <li>
-        z <code>Single z</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    hydra<ul>
-      <li>
-        bumper <code>Boolean bumper</code>
-      </li>
-      <li>
-        enabled <code>Boolean enabled</code>
-      </li>
-      <li>
-        enableHemisphereTracking <code>void enableHemisphereTracking ()</code>
-      </li>
-      <li>
-        four <code>Boolean four</code>
-      </li>
-      <li>
-        isDocked <code>Boolean isDocked</code>
-      </li>
-      <li>
-        joybutton <code>Boolean joybutton</code>
-      </li>
-      <li>
-        joyx <code>Single joyx</code>
-      </li>
-      <li>
-        joyy <code>Single joyy</code>
-      </li>
-      <li>
-        one <code>Boolean one</code>
-      </li>
-      <li>
-        pitch <code>Single pitch</code>
-      </li>
-      <li>
-        q0 <code>Single q0</code>
-      </li>
-      <li>
-        q1 <code>Single q1</code>
-      </li>
-      <li>
-        q2 <code>Single q2</code>
-      </li>
-      <li>
-        q3 <code>Single q3</code>
-      </li>
-      <li>
-        roll <code>Single roll</code>
-      </li>
-      <li>
-        side <code>Char side</code>
-      </li>
-      <li>
-        start <code>Boolean start</code>
-      </li>
-      <li>
-        three <code>Boolean three</code>
-      </li>
-      <li>
-        trigger <code>Single trigger</code>
-      </li>
-      <li>
-        two <code>Boolean two</code>
-      </li>
-      <li>
-        update <code>Event</code>
-      </li>
-      <li>
-        x <code>Single x</code>
-      </li>
-      <li>
-        y <code>Single y</code>
-      </li>
-      <li>
-        yaw <code>Single yaw</code>
-      </li>
-      <li>
-        z <code>Single z</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    iPad<ul>
-      <li>
-        continuousYawMode <code>Boolean continuousYawMode</code>
-      </li>
-      <li>
-        pitch <code>Double pitch</code>
-      </li>
-      <li>
-        roll <code>Double roll</code>
-      </li>
-      <li>
-        yaw <code>Double yaw</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    iPhone<ul>
-      <li>
-        continuousYawMode <code>Boolean continuousYawMode</code>
-      </li>
-      <li>
-        pitch <code>Double pitch</code>
-      </li>
-      <li>
-        roll <code>Double roll</code>
-      </li>
-      <li>
-        yaw <code>Double yaw</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    iPod<ul>
-      <li>
-        continuousYawMode <code>Boolean continuousYawMode</code>
-      </li>
-      <li>
-        pitch <code>Double pitch</code>
-      </li>
-      <li>
-        roll <code>Double roll</code>
-      </li>
-      <li>
-        yaw <code>Double yaw</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    joystick<ul>
-      <li>
-        getDown <code>Boolean getDown (Int32 button)</code>
-      </li>
-      <li>
-        getPressed <code>Boolean getPressed (Int32 button)</code>
-      </li>
-      <li>
-        pov <code>Int32[] pov</code>
-      </li>
-      <li>
-        setRange <code>void setRange (Int32 lowerRange,Int32 upperRange)</code>
-      </li>
-      <li>
-        sliders <code>Int32[] sliders</code>
-      </li>
-      <li>
-        x <code>Int32 x</code>
-      </li>
-      <li>
-        xRotation <code>Int32 xRotation</code>
-      </li>
-      <li>
-        y <code>Int32 y</code>
-      </li>
-      <li>
-        yRotation <code>Int32 yRotation</code>
-      </li>
-      <li>
-        z <code>Int32 z</code>
-      </li>
-      <li>
-        zRotation <code>Int32 zRotation</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    Key <code>Enum</code><ul>
-      <li>
-        A <code>A = 10</code>
-      </li>
-      <li>
-        AbntC1 <code>AbntC1 = 36</code>
-      </li>
-      <li>
-        AbntC2 <code>AbntC2 = 37</code>
-      </li>
-      <li>
-        Apostrophe <code>Apostrophe = 38</code>
-      </li>
-      <li>
-        Applications <code>Applications = 39</code>
-      </li>
-      <li>
-        AT <code>AT = 40</code>
-      </li>
-      <li>
-        AX <code>AX = 41</code>
-      </li>
-      <li>
-        B <code>B = 11</code>
-      </li>
-      <li>
-        Backslash <code>Backslash = 43</code>
-      </li>
-      <li>
-        Backspace <code>Backspace = 42</code>
-      </li>
-      <li>
-        C <code>C = 12</code>
-      </li>
-      <li>
-        Calculator <code>Calculator = 44</code>
-      </li>
-      <li>
-        CapsLock <code>CapsLock = 45</code>
-      </li>
-      <li>
-        Colon <code>Colon = 46</code>
-      </li>
-      <li>
-        Comma <code>Comma = 47</code>
-      </li>
-      <li>
-        Convert <code>Convert = 48</code>
-      </li>
-      <li>
-        D <code>D = 13</code>
-      </li>
-      <li>
-        D0 <code>D0 = 0</code>
-      </li>
-      <li>
-        D1 <code>D1 = 1</code>
-      </li>
-      <li>
-        D2 <code>D2 = 2</code>
-      </li>
-      <li>
-        D3 <code>D3 = 3</code>
-      </li>
-      <li>
-        D4 <code>D4 = 4</code>
-      </li>
-      <li>
-        D5 <code>D5 = 5</code>
-      </li>
-      <li>
-        D6 <code>D6 = 6</code>
-      </li>
-      <li>
-        D7 <code>D7 = 7</code>
-      </li>
-      <li>
-        D8 <code>D8 = 8</code>
-      </li>
-      <li>
-        D9 <code>D9 = 9</code>
-      </li>
-      <li>
-        Delete <code>Delete = 49</code>
-      </li>
-      <li>
-        DownArrow <code>DownArrow = 50</code>
-      </li>
-      <li>
-        E <code>E = 14</code>
-      </li>
-      <li>
-        End <code>End = 51</code>
-      </li>
-      <li>
-        Equals <code>Equals = 52</code>
-      </li>
-      <li>
-        Escape <code>Escape = 53</code>
-      </li>
-      <li>
-        F <code>F = 15</code>
-      </li>
-      <li>
-        F1 <code>F1 = 54</code>
-      </li>
-      <li>
-        F10 <code>F10 = 63</code>
-      </li>
-      <li>
-        F11 <code>F11 = 64</code>
-      </li>
-      <li>
-        F12 <code>F12 = 65</code>
-      </li>
-      <li>
-        F13 <code>F13 = 66</code>
-      </li>
-      <li>
-        F14 <code>F14 = 67</code>
-      </li>
-      <li>
-        F15 <code>F15 = 68</code>
-      </li>
-      <li>
-        F2 <code>F2 = 55</code>
-      </li>
-      <li>
-        F3 <code>F3 = 56</code>
-      </li>
-      <li>
-        F4 <code>F4 = 57</code>
-      </li>
-      <li>
-        F5 <code>F5 = 58</code>
-      </li>
-      <li>
-        F6 <code>F6 = 59</code>
-      </li>
-      <li>
-        F7 <code>F7 = 60</code>
-      </li>
-      <li>
-        F8 <code>F8 = 61</code>
-      </li>
-      <li>
-        F9 <code>F9 = 62</code>
-      </li>
-      <li>
-        G <code>G = 16</code>
-      </li>
-      <li>
-        Grave <code>Grave = 69</code>
-      </li>
-      <li>
-        H <code>H = 17</code>
-      </li>
-      <li>
-        Home <code>Home = 70</code>
-      </li>
-      <li>
-        I <code>I = 18</code>
-      </li>
-      <li>
-        Insert <code>Insert = 71</code>
-      </li>
-      <li>
-        J <code>J = 19</code>
-      </li>
-      <li>
-        K <code>K = 20</code>
-      </li>
-      <li>
-        Kana <code>Kana = 72</code>
-      </li>
-      <li>
-        Kanji <code>Kanji = 73</code>
-      </li>
-      <li>
-        L <code>L = 21</code>
-      </li>
-      <li>
-        LeftAlt <code>LeftAlt = 77</code>
-      </li>
-      <li>
-        LeftArrow <code>LeftArrow = 76</code>
-      </li>
-      <li>
-        LeftBracket <code>LeftBracket = 74</code>
-      </li>
-      <li>
-        LeftControl <code>LeftControl = 75</code>
-      </li>
-      <li>
-        LeftShift <code>LeftShift = 78</code>
-      </li>
-      <li>
-        LeftWindowsKey <code>LeftWindowsKey = 79</code>
-      </li>
-      <li>
-        M <code>M = 22</code>
-      </li>
-      <li>
-        Mail <code>Mail = 80</code>
-      </li>
-      <li>
-        MediaSelect <code>MediaSelect = 81</code>
-      </li>
-      <li>
-        MediaStop <code>MediaStop = 82</code>
-      </li>
-      <li>
-        Minus <code>Minus = 83</code>
-      </li>
-      <li>
-        Mute <code>Mute = 84</code>
-      </li>
-      <li>
-        MyComputer <code>MyComputer = 85</code>
-      </li>
-      <li>
-        N <code>N = 23</code>
-      </li>
-      <li>
-        NextTrack <code>NextTrack = 86</code>
-      </li>
-      <li>
-        NoConvert <code>NoConvert = 87</code>
-      </li>
-      <li>
-        NumberLock <code>NumberLock = 88</code>
-      </li>
-      <li>
-        NumberPad0 <code>NumberPad0 = 89</code>
-      </li>
-      <li>
-        NumberPad1 <code>NumberPad1 = 90</code>
-      </li>
-      <li>
-        NumberPad2 <code>NumberPad2 = 91</code>
-      </li>
-      <li>
-        NumberPad3 <code>NumberPad3 = 92</code>
-      </li>
-      <li>
-        NumberPad4 <code>NumberPad4 = 93</code>
-      </li>
-      <li>
-        NumberPad5 <code>NumberPad5 = 94</code>
-      </li>
-      <li>
-        NumberPad6 <code>NumberPad6 = 95</code>
-      </li>
-      <li>
-        NumberPad7 <code>NumberPad7 = 96</code>
-      </li>
-      <li>
-        NumberPad8 <code>NumberPad8 = 97</code>
-      </li>
-      <li>
-        NumberPad9 <code>NumberPad9 = 98</code>
-      </li>
-      <li>
-        NumberPadComma <code>NumberPadComma = 99</code>
-      </li>
-      <li>
-        NumberPadEnter <code>NumberPadEnter = 100</code>
-      </li>
-      <li>
-        NumberPadEquals <code>NumberPadEquals = 101</code>
-      </li>
-      <li>
-        NumberPadMinus <code>NumberPadMinus = 102</code>
-      </li>
-      <li>
-        NumberPadPeriod <code>NumberPadPeriod = 103</code>
-      </li>
-      <li>
-        NumberPadPlus <code>NumberPadPlus = 104</code>
-      </li>
-      <li>
-        NumberPadSlash <code>NumberPadSlash = 105</code>
-      </li>
-      <li>
-        NumberPadStar <code>NumberPadStar = 106</code>
-      </li>
-      <li>
-        O <code>O = 24</code>
-      </li>
-      <li>
-        Oem102 <code>Oem102 = 107</code>
-      </li>
-      <li>
-        P <code>P = 25</code>
-      </li>
-      <li>
-        PageDown <code>PageDown = 108</code>
-      </li>
-      <li>
-        PageUp <code>PageUp = 109</code>
-      </li>
-      <li>
-        Pause <code>Pause = 110</code>
-      </li>
-      <li>
-        Period <code>Period = 111</code>
-      </li>
-      <li>
-        PlayPause <code>PlayPause = 112</code>
-      </li>
-      <li>
-        Power <code>Power = 113</code>
-      </li>
-      <li>
-        PreviousTrack <code>PreviousTrack = 114</code>
-      </li>
-      <li>
-        PrintScreen <code>PrintScreen = 128</code>
-      </li>
-      <li>
-        Q <code>Q = 26</code>
-      </li>
-      <li>
-        R <code>R = 27</code>
-      </li>
-      <li>
-        Return <code>Return = 117</code>
-      </li>
-      <li>
-        RightAlt <code>RightAlt = 119</code>
-      </li>
-      <li>
-        RightArrow <code>RightArrow = 118</code>
-      </li>
-      <li>
-        RightBracket <code>RightBracket = 115</code>
-      </li>
-      <li>
-        RightControl <code>RightControl = 116</code>
-      </li>
-      <li>
-        RightShift <code>RightShift = 120</code>
-      </li>
-      <li>
-        RightWindowsKey <code>RightWindowsKey = 121</code>
-      </li>
-      <li>
-        S <code>S = 28</code>
-      </li>
-      <li>
-        ScrollLock <code>ScrollLock = 122</code>
-      </li>
-      <li>
-        Semicolon <code>Semicolon = 123</code>
-      </li>
-      <li>
-        Slash <code>Slash = 124</code>
-      </li>
-      <li>
-        Sleep <code>Sleep = 125</code>
-      </li>
-      <li>
-        Space <code>Space = 126</code>
-      </li>
-      <li>
-        Stop <code>Stop = 127</code>
-      </li>
-      <li>
-        T <code>T = 29</code>
-      </li>
-      <li>
-        Tab <code>Tab = 129</code>
-      </li>
-      <li>
-        U <code>U = 30</code>
-      </li>
-      <li>
-        Underline <code>Underline = 130</code>
-      </li>
-      <li>
-        Unknown <code>Unknown = 144</code>
-      </li>
-      <li>
-        Unlabeled <code>Unlabeled = 131</code>
-      </li>
-      <li>
-        UpArrow <code>UpArrow = 132</code>
-      </li>
-      <li>
-        V <code>V = 31</code>
-      </li>
-      <li>
-        W <code>W = 32</code>
-      </li>
-      <li>
-        Wake <code>Wake = 135</code>
-      </li>
-      <li>
-        WebBack <code>WebBack = 136</code>
-      </li>
-      <li>
-        WebFavorites <code>WebFavorites = 137</code>
-      </li>
-      <li>
-        WebForward <code>WebForward = 138</code>
-      </li>
-      <li>
-        WebHome <code>WebHome = 139</code>
-      </li>
-      <li>
-        WebRefresh <code>WebRefresh = 140</code>
-      </li>
-      <li>
-        WebSearch <code>WebSearch = 141</code>
-      </li>
-      <li>
-        WebStop <code>WebStop = 142</code>
-      </li>
-      <li>
-        VolumeDown <code>VolumeDown = 133</code>
-      </li>
-      <li>
-        VolumeUp <code>VolumeUp = 134</code>
-      </li>
-      <li>
-        X <code>X = 33</code>
-      </li>
-      <li>
-        Y <code>Y = 34</code>
-      </li>
-      <li>
-        Yen <code>Yen = 143</code>
-      </li>
-      <li>
-        Z <code>Z = 35</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    keyboard<ul>
-      <li>
-        getKeyDown <code>Boolean getKeyDown (Key key)</code>
-      </li>
-      <li>
-        getKeyUp <code>Boolean getKeyUp (Key key)</code>
-      </li>
-      <li>
-        getPressed <code>Boolean getPressed (Key key)</code>
-      </li>
-      <li>
-        setKey <code>void setKey (Key key,Boolean down)</code>
-      </li>
-      <li>
-        setKeyDown <code>void setKeyDown (Key key)</code>
-      </li>
-      <li>
-        setKeyUp <code>void setKeyUp (Key key)</code>
-      </li>
-      <li>
-        setPressed <code>void setPressed (Key key)</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    midi<ul>
-      <li>
-        data <code>DataGlobal data</code><ul>
-          <li>
-            buffer <code>Byte[] buffer</code>
-          </li>
-          <li>
-            channel <code>Byte channel</code>
-          </li>
-          <li>
-            status <code>MidiStatus status</code>
-          </li>
-          <li>
-            timestamp <code>Int64 timestamp</code>
-          </li>
-        </ul>
-      </li>
-      <li>
-        update <code>Event</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    MidiStatus <code>Enum</code><ul>
-      <li>
-        ChannelAftertouch <code>ChannelAftertouch = 13</code>
-      </li>
-      <li>
-        Control <code>Control = 11</code>
-      </li>
-      <li>
-        None <code>None = 0</code>
-      </li>
-      <li>
-        NoteOff <code>NoteOff = 8</code>
-      </li>
-      <li>
-        NoteOn <code>NoteOn = 9</code>
-      </li>
-      <li>
-        PitchBendChange <code>PitchBendChange = 14</code>
-      </li>
-      <li>
-        PolyphonicAftertouch <code>PolyphonicAftertouch = 10</code>
-      </li>
-      <li>
-        ProgramChange <code>ProgramChange = 12</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    mouse<ul>
-      <li>
-        deltaX <code>Double deltaX</code>
-      </li>
-      <li>
-        deltaY <code>Double deltaY</code>
-      </li>
-      <li>
-        getButton <code>Boolean getButton (Int32 button)</code>
-      </li>
-      <li>
-        getPressed <code>Boolean getPressed (Int32 button)</code>
-      </li>
-      <li>
-        leftButton <code>Boolean leftButton</code>
-      </li>
-      <li>
-        middleButton <code>Boolean middleButton</code>
-      </li>
-      <li>
-        rightButton <code>Boolean rightButton</code>
-      </li>
-      <li>
-        setButton <code>void setButton (Int32 button,Boolean pressed)</code>
-      </li>
-      <li>
-        setPressed <code>void setPressed (Int32 button)</code>
-      </li>
-      <li>
-        wheel <code>Int32 wheel</code>
-      </li>
-      <li>
-        wheelDown <code>Boolean wheelDown</code>
-      </li>
-      <li>
-        wheelMax <code>Int32 wheelMax</code>
-      </li>
-      <li>
-        wheelUp <code>Boolean wheelUp</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    NunchuckButtons <code>Enum</code><ul>
-      <li>
-        C <code>C = 2</code>
-      </li>
-      <li>
-        Z <code>Z = 1</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    oculusVR<ul>
-      <li>
-        center <code>void center ()</code>
-      </li>
-      <li>
-        pitch <code>Single pitch</code>
-      </li>
-      <li>
-        roll <code>Single roll</code>
-      </li>
-      <li>
-        update <code>Event</code>
-      </li>
-      <li>
-        x <code>Single x</code>
-      </li>
-      <li>
-        y <code>Single y</code>
-      </li>
-      <li>
-        yaw <code>Single yaw</code>
-      </li>
-      <li>
-        z <code>Single z</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    ppJoy<ul>
-      <li>
-        setAxis <code>void setAxis (AxisTypes axisType,Int32 value)</code>
-      </li>
-      <li>
-        setButton <code>void setButton (Int32 button,Boolean pressed)</code>
-      </li>
-      <li>
-        setPressed <code>void setPressed (Int32 button)</code>
-      </li>
-      <li>
-        setRange <code>void setRange (Int32 lowerRange,Int32 upperRange)</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    speech<ul>
-      <li>
-        said <code>Boolean said (String text)</code>
-      </li>
-      <li>
-        said <code>Boolean said (String text,Single confidence)</code>
-      </li>
-      <li>
-        say <code>void say (String text)</code>
-      </li>
-      <li>
-        selectVoice <code>void selectVoice (String name)</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    system<ul>
-      <li>
-        setThreadTiming <code>void setThreadTiming (TimingTypes timing)</code>
-      </li>
-      <li>
-        threadExecutionInterval <code>Int32 threadExecutionInterval</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    TimingTypes <code>Enum</code><ul>
-      <li>
-        HighresSystemTimer <code>HighresSystemTimer = 3</code>
-      </li>
-      <li>
-        SystemTimer <code>SystemTimer = 1</code>
-      </li>
-      <li>
-        ThreadYield <code>ThreadYield = 2</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    trackIR<ul>
-      <li>
-        pitch <code>Single pitch</code>
-      </li>
-      <li>
-        roll <code>Single roll</code>
-      </li>
-      <li>
-        update <code>Event</code>
-      </li>
-      <li>
-        x <code>Single x</code>
-      </li>
-      <li>
-        y <code>Single y</code>
-      </li>
-      <li>
-        yaw <code>Single yaw</code>
-      </li>
-      <li>
-        z <code>Single z</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    Units <code>Enum</code><ul>
-      <li>
-        Degrees <code>Degrees = 1</code>
-      </li>
-      <li>
-        Radians <code>Radians = 2</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    wiimote<ul>
-      <li>
-        acceleration <code>AccelerationGlobal acceleration</code><ul>
-          <li>
-            calibrated <code>Event</code>
-          </li>
-          <li>
-            update <code>Event</code>
-          </li>
-          <li>
-            x <code>Double x</code>
-          </li>
-          <li>
-            y <code>Double y</code>
-          </li>
-          <li>
-            z <code>Double z</code>
-          </li>
-        </ul>
-      </li>
-      <li>
-        ahrs <code>EulerAngles ahrs</code><ul>
-          <li>
-            pitch <code>Double pitch</code>
-          </li>
-          <li>
-            roll <code>Double roll</code>
-          </li>
-          <li>
-            yaw <code>Double yaw</code>
-          </li>
-        </ul>
-      </li>
-      <li>
-        buttons <code>WiimoteButtonState buttons</code><ul>
-          <li>
-            button_down <code>Boolean button_down (WiimoteButtons b)</code>
-          </li>
-          <li>
-            button_pressed <code>Boolean button_pressed (WiimoteButtons b)</code>
-          </li>
-          <li>
-            update <code>Event</code>
-          </li>
-        </ul>
-      </li>
-      <li>
-        enable <code>void enable (WiimoteCapabilities flags)</code>
-      </li>
-      <li>
-        motionplus <code>MotionPlusGlobal motionplus</code><ul>
-          <li>
-            calibrated <code>Event</code>
-          </li>
-          <li>
-            pitch_left <code>Double pitch_left</code>
-          </li>
-          <li>
-            roll_left <code>Double roll_left</code>
-          </li>
-          <li>
-            update <code>Event</code>
-          </li>
-          <li>
-            yaw_down <code>Double yaw_down</code>
-          </li>
-        </ul>
-      </li>
-      <li>
-        nunchuck <code>NunchuckGlobal nunchuck</code><ul>
-          <li>
-            acceleration <code>Acceleration acceleration</code><ul>
-              <li>
-                x <code>Double x</code>
-              </li>
-              <li>
-                y <code>Double y</code>
-              </li>
-              <li>
-                z <code>Double z</code>
-              </li>
-            </ul>
-          </li>
-          <li>
-            buttons <code>NunchuckButtonState buttons</code><ul>
-              <li>
-                button_down <code>Boolean button_down (NunchuckButtons b)</code>
-              </li>
-            </ul>
-          </li>
-          <li>
-            stick <code>NunchuckStick stick</code><ul>
-              <li>
-                x <code>Double x</code>
-              </li>
-              <li>
-                y <code>Double y</code>
-              </li>
-            </ul>
-          </li>
-          <li>
-            update <code>Event</code>
-          </li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-  <li>
-    WiimoteButtons <code>Enum</code><ul>
-      <li>
-        A <code>A = 8</code>
-      </li>
-      <li>
-        B <code>B = 4</code>
-      </li>
-      <li>
-        DPadDown <code>DPadDown = 1024</code>
-      </li>
-      <li>
-        DPadLeft <code>DPadLeft = 256</code>
-      </li>
-      <li>
-        DPadRight <code>DPadRight = 512</code>
-      </li>
-      <li>
-        DPadUp <code>DPadUp = 2048</code>
-      </li>
-      <li>
-        Home <code>Home = 128</code>
-      </li>
-      <li>
-        Minus <code>Minus = 16</code>
-      </li>
-      <li>
-        One <code>One = 2</code>
-      </li>
-      <li>
-        Plus <code>Plus = 4096</code>
-      </li>
-      <li>
-        Two <code>Two = 1</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    WiimoteCapabilities <code>Enum</code><ul>
-      <li>
-        Extension <code>Extension = 4</code>
-      </li>
-      <li>
-        IR <code>IR = 8</code>
-      </li>
-      <li>
-        MotionPlus <code>MotionPlus = 2</code>
-      </li>
-      <li>
-        None <code>None = 0</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    vJoy<ul>
-      <li>
-        axisMax <code>Int32 axisMax</code>
-      </li>
-      <li>
-        continuousPovMax <code>Int32 continuousPovMax</code>
-      </li>
-      <li>
-        dial <code>Int32 dial</code>
-      </li>
-      <li>
-        rx <code>Int32 rx</code>
-      </li>
-      <li>
-        ry <code>Int32 ry</code>
-      </li>
-      <li>
-        rz <code>Int32 rz</code>
-      </li>
-      <li>
-        setAnalogPov <code>void setAnalogPov (Int32 pov,Int32 value)</code>
-      </li>
-      <li>
-        setButton <code>void setButton (Int32 button,Boolean pressed)</code>
-      </li>
-      <li>
-        setDigitalPov <code>void setDigitalPov (Int32 pov,VJoyPov direction)</code>
-      </li>
-      <li>
-        setPressed <code>void setPressed (Int32 button)</code>
-      </li>
-      <li>
-        slider <code>Int32 slider</code>
-      </li>
-      <li>
-        version <code>VJoyVersionGlobal version</code><ul>
-          <li>
-            api <code>UInt32 api</code>
-          </li>
-          <li>
-            driver <code>UInt32 driver</code>
-          </li>
-        </ul>
-      </li>
-      <li>
-        x <code>Int32 x</code>
-      </li>
-      <li>
-        y <code>Int32 y</code>
-      </li>
-      <li>
-        z <code>Int32 z</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    VJoyPov <code>Enum</code><ul>
-      <li>
-        Down <code>Down = 2</code>
-      </li>
-      <li>
-        Left <code>Left = 3</code>
-      </li>
-      <li>
-        Nil <code>Nil = -1</code>
-      </li>
-      <li>
-        Right <code>Right = 1</code>
-      </li>
-      <li>
-        Up <code>Up = 0</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    vuzix<ul>
-      <li>
-        continuousYawMode <code>Boolean continuousYawMode</code>
-      </li>
-      <li>
-        DataUnits <code>VuzixDataUnits DataUnits</code>
-      </li>
-      <li>
-        pitch <code>Double pitch</code>
-      </li>
-      <li>
-        roll <code>Double roll</code>
-      </li>
-      <li>
-        x <code>Double x</code>
-      </li>
-      <li>
-        y <code>Double y</code>
-      </li>
-      <li>
-        yaw <code>Double yaw</code>
-      </li>
-      <li>
-        z <code>Double z</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    VuzixDataUnits <code>Enum</code><ul>
-      <li>
-        DEGREES <code>DEGREES = 1</code>
-      </li>
-      <li>
-        RADIANS <code>RADIANS = 2</code>
-      </li>
-      <li>
-        RAW <code>RAW = 0</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    xbox360<ul>
-      <li>
-        a <code>Boolean a</code>
-      </li>
-      <li>
-        b <code>Boolean b</code>
-      </li>
-      <li>
-        back <code>Boolean back</code>
-      </li>
-      <li>
-        down <code>Boolean down</code>
-      </li>
-      <li>
-        left <code>Boolean left</code>
-      </li>
-      <li>
-        leftShoulder <code>Boolean leftShoulder</code>
-      </li>
-      <li>
-        leftStickX <code>Double leftStickX</code>
-      </li>
-      <li>
-        leftStickY <code>Double leftStickY</code>
-      </li>
-      <li>
-        leftThumb <code>Boolean leftThumb</code>
-      </li>
-      <li>
-        leftTrigger <code>Double leftTrigger</code>
-      </li>
-      <li>
-        right <code>Boolean right</code>
-      </li>
-      <li>
-        rightShoulder <code>Boolean rightShoulder</code>
-      </li>
-      <li>
-        rightStickX <code>Double rightStickX</code>
-      </li>
-      <li>
-        rightStickY <code>Double rightStickY</code>
-      </li>
-      <li>
-        rightThumb <code>Boolean rightThumb</code>
-      </li>
-      <li>
-        rightTrigger <code>Double rightTrigger</code>
-      </li>
-      <li>
-        start <code>Boolean start</code>
-      </li>
-      <li>
-        up <code>Boolean up</code>
-      </li>
-      <li>
-        x <code>Boolean x</code>
-      </li>
-      <li>
-        y <code>Boolean y</code>
-      </li>
-    </ul>
-  </li>
-  <li>
-    yei<ul>
-      <li>
-        button0 <code>Boolean button0</code>
-      </li>
-      <li>
-        button1 <code>Boolean button1</code>
-      </li>
-      <li>
-        pitch <code>Double pitch</code>
-      </li>
-      <li>
-        roll <code>Double roll</code>
-      </li>
-      <li>
-        tareSensor <code>void tareSensor ()</code>
-      </li>
-      <li>
-        update <code>Event</code>
-      </li>
-      <li>
-        yaw <code>Double yaw</code>
-      </li>
-    </ul>
-  </li>
-</ul>
+# Reference
+
+This page contains the full reference for each of FreePIE's built-in plugins and libraries. 
+
+# Devices
+
+### `ahrsImu`
+
+* pitch `Single pitch`
+* roll `Single roll`
+* update `Event`
+* yaw `Single yaw`
+
+### `android`
+
+* googlePitch `Double googlePitch`
+* googleRoll `Double googleRoll`
+* googleYaw `Double googleYaw`
+* pitch `Double pitch`
+* raw `RawGlobal raw`
+  * ax `Double ax`
+  * ay `Double ay`
+  * az `Double az`
+  * gx `Double gx`
+  * gy `Double gy`
+  * gz `Double gz`
+  * mx `Double mx`
+  * my `Double my`
+  * mz `Double mz`
+* roll `Double roll`
+* update `Event`
+* yaw `Double yaw`
+
+### `cinemizer`
+
+* pitch `Single pitch`
+* roll `Single roll`
+* update `Event`
+* yaw `Single yaw`
+
+### `freeImu`
+
+* pitch `Single pitch`
+* roll `Single roll`
+* update `Event`
+* yaw `Single yaw`
+
+### `freespace`
+
+* continuousYawMode `Boolean continuousYawMode`
+* pitch `Double pitch`
+* roll `Double roll`
+* yaw `Double yaw`
+
+### `freeTrack`
+
+* pitch `Single pitch`
+* roll `Single roll`
+* update `Event`
+* x `Single x`
+* y `Single y`
+* yaw `Single yaw`
+* z `Single z`  
+
+### `hydra`
+
+* bumper `Boolean bumper`
+* enabled `Boolean enabled`
+* enableHemisphereTracking `void enableHemisphereTracking ()`
+* four `Boolean four`
+* isDocked `Boolean isDocked`
+* joybutton `Boolean joybutton`
+* joyx `Single joyx`
+* joyy `Single joyy`
+* one `Boolean one`
+* pitch `Single pitch`
+* q0 `Single q0`
+* q1 `Single q1`
+* q2 `Single q2`
+* q3 `Single q3`
+* roll `Single roll`
+* side `Char side`
+* start `Boolean start`
+* three `Boolean three`
+* trigger `Single trigger`
+* two `Boolean two`
+* update `Event`
+* x `Single x`
+* y `Single y`
+* yaw `Single yaw`
+* z `Single z`
+
+### `iPad`
+
+* continuousYawMode `Boolean continuousYawMode`
+* pitch `Double pitch`
+* roll `Double roll`
+* yaw `Double yaw`
+
+### `iPhone`
+
+* continuousYawMode `Boolean continuousYawMode`
+* pitch `Double pitch`
+* roll `Double roll`
+* yaw `Double yaw`
+
+### `iPod`
+
+* continuousYawMode `Boolean continuousYawMode`
+* pitch `Double pitch`
+* roll `Double roll`
+* yaw `Double yaw`
+
+### `joystick`
+
+* getDown `Boolean getDown (Int32 button)`
+* getPressed `Boolean getPressed (Int32 button)`
+* pov `Int32[] pov`
+* setRange `void setRange (Int32 lowerRange,Int32 upperRange)`
+* sliders `Int32[] sliders`
+* x `Int32 x`
+* xRotation `Int32 xRotation`
+* y `Int32 y`
+* yRotation `Int32 yRotation`
+* z `Int32 z`
+* zRotation `Int32 zRotation`
+
+### `keyboard`
+
+* getKeyDown `Boolean getKeyDown (Key key)`
+* getKeyUp `Boolean getKeyUp (Key key)`
+* getPressed `Boolean getPressed (Key key)`
+* setKey `void setKey (Key key,Boolean down)`
+* setKeyDown `void setKeyDown (Key key)`
+* setKeyUp `void setKeyUp (Key key)`
+* setPressed `void setPressed (Key key)`
+
+### `midi`
+
+* data `DataGlobal data<`
+  * buffer `Byte[] buffer<`  
+  * channel `Byte channel<`  
+  * status `MidiStatus status<`  
+  * timestamp `Int64 timestamp<`
+* update `Event`
+
+### `mouse`
+
+* deltaX `Double deltaX`
+* deltaY `Double deltaY`
+* getButton `Boolean getButton (Int32 button)`
+* getPressed `Boolean getPressed (Int32 button)`
+* leftButton `Boolean leftButton`
+* middleButton `Boolean middleButton`
+* rightButton `Boolean rightButton`
+* setButton `void setButton (Int32 button,Boolean pressed)`
+* setPressed `void setPressed (Int32 button)`
+* wheel `Int32 wheel`
+* wheelDown `Boolean wheelDown`
+* wheelMax `Int32 wheelMax`
+* wheelUp `Boolean wheelUp`
+
+The mouse plugin allows you to control and get the status of the mouse form your script.
+
+However, controlling the mouse is often inaccurate using this library, since you can only control the mouse's "delta", or speed into a specific direction, and Python's execution timing isn't always 100% accurate. Consequently, you also cannot move it to a specific position. **Check out [this guide](https://github.com/AndersMalmgren/FreePIE/wiki/Accurately-Controlling-Your-Mouse-Pointer) on accurately controlling your mouse.**
+
+### `oculusVR`
+
+* center `void center ()`
+* pitch `Single pitch`
+* roll `Single roll`
+* update `Event`
+* x `Single x`
+* y `Single y`
+* yaw `Single yaw`
+* z `Single z`
+
+### `ppJoy`
+
+* setAxis `void setAxis (AxisTypes axisType,Int32 value)`
+* setButton `void setButton (Int32 button,Boolean pressed)`
+* setPressed `void setPressed (Int32 button)`
+* setRange `void setRange (Int32 lowerRange,Int32 upperRange)`
+
+### `speech`
+
+* said `Boolean said (String text)`
+* said `Boolean said (String text,Single confidence)`
+* say `void say (String text)`
+* selectVoice `void selectVoice (String name)`
+
+### `trackIR`
+
+* pitch `Single pitch`
+* roll `Single roll`
+* update `Event`
+* x `Single x`
+* y `Single y`
+* yaw `Single yaw`
+* z `Single z`
+
+### `wiimote`
+
+* acceleration `AccelerationGlobal acceleration`
+  * calibrated `Event`  
+  * update `Event`  
+  * x `Double x`  
+  * y `Double y`  
+  * z `Double z`
+* ahrs `EulerAngles ahrs`
+  * pitch `Double pitch`  
+  * roll `Double roll`  
+  * yaw `Double yaw`
+* buttons `WiimoteButtonState buttons`       
+  * button_down `Boolean button_down (WiimoteButtons b)`  
+  * button_pressed `Boolean button_pressed (WiimoteButtons b)`  
+  * update `Event`
+* enable `void enable (WiimoteCapabilities flags)`
+* motionplus `MotionPlusGlobal motionplus`
+  * calibrated `Event`  
+  * pitch_left `Double pitch_left`
+  * roll_left `Double roll_left`
+  * update `Event`
+  * yaw_down `Double yaw_down`
+* nunchuck `NunchuckGlobal nunchuck`
+  * acceleration `Acceleration acceleration`
+    * x `Double x`      
+    * y `Double y`      
+    * z `Double z`    
+  * buttons `NunchuckButtonState buttons`
+    * button_down `Boolean button_down (NunchuckButtons b)`    
+  * stick `NunchuckStick stick`
+    * x `Double x`      
+    * y `Double y`     
+  * update `Event`
+
+### `vJoy`
+
+* axisMax `Int32 axisMax`
+* continuousPovMax `Int32 continuousPovMax`
+* dial `Int32 dial`
+* rx `Int32 rx`
+* ry `Int32 ry`
+* rz `Int32 rz`
+* setAnalogPov `void setAnalogPov (Int32 pov, Int32 value)`
+* setButton `void setButton (Int32 button, Boolean pressed)`
+* setDigitalPov `void setDigitalPov (Int32 pov, VJoyPov direction)`
+* setPressed `void setPressed (Int32 button)`
+* slider `Int32 slider`
+* version `VJoyVersionGlobal version`
+  * api `UInt32 api`  
+  * driver `UInt32 driver`
+* x `Int32 x`
+* y `Int32 y`
+* z `Int32 z`
+
+### `vuzix`
+
+* continuousYawMode `Boolean continuousYawMode`
+* DataUnits `VuzixDataUnits DataUnits`
+* pitch `Double pitch`
+* roll `Double roll`
+* x `Double x`
+* y `Double y`
+* yaw `Double yaw`
+* z `Double z`
+
+### `xbox360`
+
+* a `Boolean a`
+* b `Boolean b`
+* back `Boolean back`
+* down `Boolean down`
+* left `Boolean left`
+* leftShoulder `Boolean leftShoulder`
+* leftStickX `Double leftStickX`
+* leftStickY `Double leftStickY`
+* leftThumb `Boolean leftThumb`
+* leftTrigger `Double leftTrigger`
+* right `Boolean right`
+* rightShoulder `Boolean rightShoulder`
+* rightStickX `Double rightStickX`
+* rightStickY `Double rightStickY`
+* rightThumb `Boolean rightThumb`
+* rightTrigger `Double rightTrigger`
+* start `Boolean start`
+* up `Boolean up`
+* x `Boolean x`
+* y `Boolean y`
+
+### `yei`
+
+* button0 `Boolean button0`
+* button1 `Boolean button1`
+* pitch `Double pitch`
+* roll `Double roll`
+* tareSensor `void tareSensor ()`
+* update `Event`
+* yaw `Double yaw`
+
+# Enums
+
+### `AxisTypes`
+
+* Dial `Dial = 7`
+* Slider `Slider = 4`
+* X `X = 0`
+* XRotation `XRotation = 5`
+* Y `Y = 1`
+* YRotation `YRotation = 6`
+* ZAxis `ZAxis = 2`
+* ZRotation `ZRotation = 3`
+
+### `Key`
+
+* A `A = 10`
+* AbntC1 `AbntC1 = 36`
+* AbntC2 `AbntC2 = 37`
+* Apostrophe `Apostrophe = 38`
+* Applications `Applications = 39`
+* AT `AT = 40`
+* AX `AX = 41`
+* B `B = 11`
+* Backslash `Backslash = 43`
+* Backspace `Backspace = 42`
+* C `C = 12`
+* Calculator `Calculator = 44`
+* CapsLock `CapsLock = 45`
+* Colon `Colon = 46`
+* Comma `Comma = 47`
+* Convert `Convert = 48`
+* D `D = 13`
+* D0 `D0 = 0`
+* D1 `D1 = 1`
+* D2 `D2 = 2`
+* D3 `D3 = 3`
+* D4 `D4 = 4`
+* D5 `D5 = 5`
+* D6 `D6 = 6`
+* D7 `D7 = 7`
+* D8 `D8 = 8`
+* D9 `D9 = 9`
+* Delete `Delete = 49`
+* DownArrow `DownArrow = 50`
+* E `E = 14`
+* End `End = 51`
+* Equals `Equals = 52`
+* Escape `Escape = 53`
+* F `F = 15`
+* F1 `F1 = 54`
+* F10 `F10 = 63`
+* F11 `F11 = 64`
+* F12 `F12 = 65`
+* F13 `F13 = 66`
+* F14 `F14 = 67`
+* F15 `F15 = 68`
+* F2 `F2 = 55`
+* F3 `F3 = 56`
+* F4 `F4 = 57`
+* F5 `F5 = 58`
+* F6 `F6 = 59`
+* F7 `F7 = 60`
+* F8 `F8 = 61`
+* F9 `F9 = 62`
+* G `G = 16`
+* Grave `Grave = 69`
+* H `H = 17`
+* Home `Home = 70`
+* I `I = 18`
+* Insert `Insert = 71`
+* J `J = 19`
+* K `K = 20`
+* Kana `Kana = 72`
+* Kanji `Kanji = 73`
+* L `L = 21`
+* LeftAlt `LeftAlt = 77`
+* LeftArrow `LeftArrow = 76`
+* LeftBracket `LeftBracket = 74`
+* LeftControl `LeftControl = 75`
+* LeftShift `LeftShift = 78`
+* LeftWindowsKey `LeftWindowsKey = 79`
+* M `M = 22`
+* Mail `Mail = 80`
+* MediaSelect `MediaSelect = 81`
+* MediaStop `MediaStop = 82`
+* Minus `Minus = 83`
+* Mute `Mute = 84`
+* MyComputer `MyComputer = 85`
+* N `N = 23`
+* NextTrack `NextTrack = 86`
+* NoConvert `NoConvert = 87`
+* NumberLock `NumberLock = 88`
+* NumberPad0 `NumberPad0 = 89`
+* NumberPad1 `NumberPad1 = 90`
+* NumberPad2 `NumberPad2 = 91`
+* NumberPad3 `NumberPad3 = 92`
+* NumberPad4 `NumberPad4 = 93`
+* NumberPad5 `NumberPad5 = 94`
+* NumberPad6 `NumberPad6 = 95`
+* NumberPad7 `NumberPad7 = 96`
+* NumberPad8 `NumberPad8 = 97`
+* NumberPad9 `NumberPad9 = 98`
+* NumberPadComma `NumberPadComma = 99`
+* NumberPadEnter `NumberPadEnter = 100`
+* NumberPadEquals `NumberPadEquals = 101`
+* NumberPadMinus `NumberPadMinus = 102`
+* NumberPadPeriod `NumberPadPeriod = 103`
+* NumberPadPlus `NumberPadPlus = 104`
+* NumberPadSlash `NumberPadSlash = 105`
+* NumberPadStar `NumberPadStar = 106`
+* O `O = 24`
+* Oem102 `Oem102 = 107`
+* P `P = 25`
+* PageDown `PageDown = 108`
+* PageUp `PageUp = 109`
+* Pause `Pause = 110`
+* Period `Period = 111`
+* PlayPause `PlayPause = 112`
+* Power `Power = 113`
+* PreviousTrack `PreviousTrack = 114`
+* PrintScreen `PrintScreen = 128`
+* Q `Q = 26`
+* R `R = 27`
+* Return `Return = 117`
+* RightAlt `RightAlt = 119`
+* RightArrow `RightArrow = 118`
+* RightBracket `RightBracket = 115`
+* RightControl `RightControl = 116`
+* RightShift `RightShift = 120`
+* RightWindowsKey `RightWindowsKey = 121`
+* S `S = 28`
+* ScrollLock `ScrollLock = 122`
+* Semicolon `Semicolon = 123`
+* Slash `Slash = 124`
+* Sleep `Sleep = 125`
+* Space `Space = 126`
+* Stop `Stop = 127`
+* T `T = 29`
+* Tab `Tab = 129`
+* U `U = 30`
+* Underline `Underline = 130`
+* Unknown `Unknown = 144`
+* Unlabeled `Unlabeled = 131`
+* UpArrow `UpArrow = 132`
+* V `V = 31`
+* W `W = 32`
+* Wake `Wake = 135`
+* WebBack `WebBack = 136`
+* WebFavorites `WebFavorites = 137`
+* WebForward `WebForward = 138`
+* WebHome `WebHome = 139`
+* WebRefresh `WebRefresh = 140`
+* WebSearch `WebSearch = 141`
+* WebStop `WebStop = 142`
+* VolumeDown `VolumeDown = 133`
+* VolumeUp `VolumeUp = 134`
+* X `X = 33`
+* Y `Y = 34`
+* Yen `Yen = 143`
+* Z `Z = 35`
+
+The naming scheme is taken from the [.NET Key Enum](https://docs.microsoft.com/en-us/dotnet/api/system.windows.input.key?view=netframework-4.8).
+
+
+### `MidiStatus`
+
+* ChannelAftertouch `ChannelAftertouch = 13`
+* Control `Control = 11`
+* None `None = 0`
+* NoteOff `NoteOff = 8`
+* NoteOn `NoteOn = 9`
+* PitchBendChange `PitchBendChange = 14`
+* PolyphonicAftertouch `PolyphonicAftertouch = 10`
+* ProgramChange `ProgramChange = 12`
+
+### `NunchuckButtons`
+
+* C `C = 2`
+* Z `Z = 1`
+
+### `TimingTypes`
+
+* HighresSystemTimer `HighresSystemTimer = 3`
+* SystemTimer `SystemTimer = 1`
+* ThreadYield `ThreadYield = 2`
+
+### `Units`
+
+* Degrees `Degrees = 1`
+*  Radians `Radians = 2`
+
+### `WiimoteButtons`
+
+* A `A = 8`
+* B `B = 4`
+* DPadDown `DPadDown = 1024`
+* DPadLeft `DPadLeft = 256`
+* DPadRight `DPadRight = 512`
+* DPadUp `DPadUp = 2048`
+* Home `Home = 128`
+* Minus `Minus = 16`
+* One `One = 2`
+* Plus `Plus = 4096`
+* Two `Two = 1`
+
+### `WiimoteCapabilities`
+  
+* Extension `Extension = 4`
+* IR `IR = 8`
+* MotionPlus `MotionPlus = 2`
+* None `None = 0`
+
+### `VJoyPov`
+
+* Down `Down = 2`
+* Left `Left = 3`
+* Nil `Nil = -1`
+* Right `Right = 1`
+* Up `Up = 0`
+
+### `VuzixDataUnits`
+
+* DEGREES `DEGREES = 1`
+* RADIANS `RADIANS = 2`
+* RAW `RAW = 0`
+
+# Utility
+
+### `diagnostics`
+
+`diagnostics` allows scripts to communicate debug info, watch values, and notifications to FreePIE's UI and as Windows notifications.
+
+* debug `void debug (String format, Object[] args)`, `void debug (Object arg)`
+  Sends a message to the *Console* tab in FreePIE.
+* notify `void notify (String title), (String title, String message), (String title, String message, Object[] args)
+  Launches a Windows Notification, with an optional title. 
+* watch `void watch (Object value)`
+  Sends a given value to FreePIE's *Watch* tab. 
+
+
+### `filters`
+
+* continuousRotation `Double continuousRotation (Double x)`, `Double continuousRotation (Double x, Units unit)`
+* deadband `Double deadband (Double x, Double deadZone, Double minY, Double maxY)`, `Double deadband (Double x,Double deadZone)`
+* delta `Double delta (Double x)`
+* ensureMapRange `Double ensureMapRange (Double x, Double xMin, Double xMax, Double yMin, Double yMax)`
+* mapRange `Double mapRange (Double x, Double xMin, Double xMax, Double yMin, Double yMax)`
+* simple `Double simple (Double x, Double smoothing)`
+* stopWatch `Boolean stopWatch (Boolean state, Int32 milliseconds)`
+
+### `freePieIO`
+
+* pitch `Single pitch`
+* roll `Single roll`
+* update `Event`
+* x `Single x`
+* y `Single y`
+* yaw `Single yaw`
+* z `Single z`
+
+This utility allows you to write and read values to and from FreePIE 1.0.355.0 or greater. This is a generic way of games and software to support a wide range of trackers.
+
+A guide for using this library can be found [here](https://github.com/AndersMalmgren/FreePIE/wiki/freePieIO).
+
+The source code for the client library can be found [here](https://github.com/AndersMalmgren/FreePIE/tree/master/Lib/IO).
+
+### `system`
+
+* setThreadTiming `void setThreadTiming (TimingTypes timing)`
+* threadExecutionInterval `Int32 threadExecutionInterval`
