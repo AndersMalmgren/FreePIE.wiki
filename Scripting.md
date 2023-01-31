@@ -55,4 +55,4 @@ yaw = math.degrees(freeTrack.yaw)
 The code completion database does not currently support these libraries, though a future version of FreePIE will do so. In the meantime, feel free to consult the [Python standard library reference](http://docs.python.org/2/library/index.html) for more details on how to use these libraries in your script. The [`math`](http://docs.python.org/2/library/math.html) library is especially helpful in FreePIE, containing plenty of useful functions for converting units and patterns from input devices into values more useful for simulating other inputs.
 
 Please see the [script examples](
-http://andersmalmgren.github.com/FreePIE/samples.html) for more ideas.
+https://andersmalmgren.github.io/FreePIE/samples.html) for more ideas.
