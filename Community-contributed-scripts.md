@@ -13,3 +13,4 @@ This page is for wiki style added scripts by the Community. The syntax for code 
 
 **Combine racing pedal axes into single axis flightsim rudder**
 - [Combine racing pedals](https://gist.github.com/gyrovague/a2a4ef1bc5f84936ebcfb7f72ca67b08)
+- [Double clutch](https://gist.github.com/abesto/a4555c893c8d089e937eb1e0ee44582a)
